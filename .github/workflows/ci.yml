@@ -1,3 +1,8 @@
+
+
+
+
+
 name: CI
 
 on:
@@ -38,10 +43,4 @@ jobs:
             requirements-dev.txt
       - name: Lint dan unit test
         run: ./ci.sh lint test
-      - name: Simpan laporan test
-        if: always()
-        uses: actions/upload-artifact@v7
-        with:
-          name: laporan-test-py${{ matrix.python-version }}
-          path: laporan-test.xml
-          retention-days: 7
+ 
